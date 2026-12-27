@@ -1,0 +1,4 @@
+# only pick versions that have been public for 14 days
+[install]
+exact = true
+minimumReleaseAge = 1209600

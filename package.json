@@ -1,0 +1,15 @@
+{
+  "name": "soundcloud-remove-comment-popups",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "license": "CC0-1.0",
+  "scripts": {
+    "build": "vite build",
+    "zip": "bun run build && rm -f extension.zip && python3 -m zipfile -c extension.zip dist/*"
+  },
+  "devDependencies": {
+    "vite": "8.4.2",
+    "vite-plugin-web-extension": "4.5.1"
+  }
+}

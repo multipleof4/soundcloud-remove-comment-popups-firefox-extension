@@ -1,0 +1,10 @@
+/* Old UI (feed, profiles, signed-out track pages): the popup sits in the strip you hover */
+.commentPopover:not(:hover) .commentPopover__wrapper {
+  visibility: hidden !important;
+}
+
+/* New UI (signed-in track pages, inside an iframe): SoundCloud labels the avatar whose comment is open.
+   If the mouse isn't on that avatar, the comment opened by itself */
+html:has(ol > li[aria-labelledby]:not(:hover)) [role="tooltip"]:not(:hover):has(a + div > div ~ div > button) {
+  visibility: hidden !important;
+}

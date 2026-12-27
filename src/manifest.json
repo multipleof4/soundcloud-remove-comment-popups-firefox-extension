@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "name": "SoundCloud Remove Comment Popups",
+  "description": "Stops comments from popping up while a track plays. Hover the waveform to read them.",
+  "homepage_url": "https://github.com/multipleof4/soundcloud-remove-comment-popups-firefox-extension",
+  "content_scripts": [
+    {
+      "matches": ["https://soundcloud.com/*"],
+      "css": ["popups.css"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{7f389f83-4476-40ca-b9ca-e6548184a6a9}",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  }
+}
