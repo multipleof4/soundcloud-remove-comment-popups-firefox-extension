@@ -16,6 +16,7 @@
       "id": "{7f389f83-4476-40ca-b9ca-e6548184a6a9}",
       "strict_min_version": "142.0",
       "data_collection_permissions": { "required": ["none"] }
-    }
+    },
+    "gecko_android": { "strict_min_version": "142.0" }
   }
 }
