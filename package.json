@@ -9,7 +9,7 @@
     "zip": "bun run build && rm -f extension.zip && python3 -m zipfile -c extension.zip dist/*"
   },
   "devDependencies": {
-    "vite": "8.4.2",
+    "vite": "8.4.4",
     "vite-plugin-web-extension": "4.5.1"
   }
 }
